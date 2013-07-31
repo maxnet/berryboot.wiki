@@ -1,1 +1,3 @@
 Welcome to the berryboot wiki!
+
+Please read README.md for more informations...
